@@ -6,6 +6,7 @@
   "scripts": {
     "build": "rm -rf dist && mkdir -p dist && cp -R manifest.json _locales src icons README.md dist/ && cd dist && zip -qr ../openproject-thunderbird-integration.xpi .",
     "watch": "node --watch-path=src --watch-path=_locales --watch-path=icons --watch-path=manifest.json --watch-preserve-output scripts/build.js",
-    "test": "node --test"
+    "test": "node --test",
+    "validate:release": "node scripts/validate-release.js"
   }
 }
