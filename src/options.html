@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="settings">OpenProject settings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <h1 data-i18n="settings">OpenProject settings</h1>
+    <form id="settings-form">
+      <label for="url" data-i18n="openProjectUrl">OpenProject URL</label>
+      <input id="url" type="url" required placeholder="https://openproject.example">
+      <label for="token" data-i18n="apiToken">Personal API token</label>
+      <input id="token" type="password" required autocomplete="off">
+      <label for="default-assignee" data-i18n="defaultAssignee">Default assignee</label>
+      <select id="default-assignee">
+        <option value="me" data-i18n="defaultAssigneeMe">Me</option>
+        <option value="last" data-i18n="defaultAssigneeLast">Last used</option>
+        <option value="none" data-i18n="defaultAssigneeNone">Nobody</option>
+      </select>
+      <button type="submit" data-i18n="saveAndTest">Save and test connection</button>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

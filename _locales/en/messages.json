@@ -1,0 +1,90 @@
+{
+  "extensionName": {
+    "message": "OpenProject Integration for Thunderbird"
+  },
+  "extensionDescription": {
+    "message": "Create OpenProject work packages from Thunderbird messages."
+  },
+  "convertToWorkPackage": {
+    "message": "Convert to OpenProject work package…"
+  },
+  "task": {
+    "message": "Task"
+  },
+  "openProjectTask": {
+    "message": "Work package"
+  },
+  "settings": {
+    "message": "OpenProject settings"
+  },
+  "openProjectUrl": {
+    "message": "OpenProject URL"
+  },
+  "apiToken": {
+    "message": "Personal API token"
+  },
+  "saveAndTest": {
+    "message": "Save and test connection"
+  },
+  "createTask": {
+    "message": "Create OpenProject task"
+  },
+  "project": {
+    "message": "Project"
+  },
+  "workPackageType": {
+    "message": "Work-package type"
+  },
+  "subject": {
+    "message": "Subject"
+  },
+  "description": {
+    "message": "Description"
+  },
+  "assignee": {
+    "message": "Assignee"
+  },
+  "defaultAssignee": {
+    "message": "Default assignee"
+  },
+  "defaultAssigneeMe": {
+    "message": "Me"
+  },
+  "defaultAssigneeLast": {
+    "message": "Last used"
+  },
+  "defaultAssigneeNone": {
+    "message": "Nobody"
+  },
+  "priority": {
+    "message": "Priority"
+  },
+  "create": {
+    "message": "Create task"
+  },
+  "connectionSuccessful": {
+    "message": "Connection successful."
+  },
+  "connectionFailed": {
+    "message": "Connection failed: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "taskCreated": {
+    "message": "Task created."
+  },
+  "openTask": {
+    "message": "Open task in OpenProject"
+  },
+  "taskCreationFailed": {
+    "message": "Task creation failed: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  }
+}

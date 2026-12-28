@@ -1,0 +1,90 @@
+{
+  "extensionName": {
+    "message": "OpenProject-Integration für Thunderbird"
+  },
+  "extensionDescription": {
+    "message": "OpenProject-Arbeitspakete aus Thunderbird-Nachrichten erstellen."
+  },
+  "convertToWorkPackage": {
+    "message": "In OpenProject-Arbeitspaket umwandeln…"
+  },
+  "task": {
+    "message": "Aufgabe"
+  },
+  "openProjectTask": {
+    "message": "Arbeitspaket"
+  },
+  "settings": {
+    "message": "OpenProject-Einstellungen"
+  },
+  "openProjectUrl": {
+    "message": "OpenProject-URL"
+  },
+  "apiToken": {
+    "message": "Persönliches API-Token"
+  },
+  "saveAndTest": {
+    "message": "Speichern und Verbindung testen"
+  },
+  "createTask": {
+    "message": "OpenProject-Aufgabe erstellen"
+  },
+  "project": {
+    "message": "Projekt"
+  },
+  "workPackageType": {
+    "message": "Arbeitspakettyp"
+  },
+  "subject": {
+    "message": "Betreff"
+  },
+  "description": {
+    "message": "Beschreibung"
+  },
+  "assignee": {
+    "message": "Zuständig"
+  },
+  "defaultAssignee": {
+    "message": "Standard-Zuständiger"
+  },
+  "defaultAssigneeMe": {
+    "message": "Ich"
+  },
+  "defaultAssigneeLast": {
+    "message": "Zuletzt verwendet"
+  },
+  "defaultAssigneeNone": {
+    "message": "Niemand"
+  },
+  "priority": {
+    "message": "Priorität"
+  },
+  "create": {
+    "message": "Aufgabe erstellen"
+  },
+  "connectionSuccessful": {
+    "message": "Verbindung erfolgreich."
+  },
+  "connectionFailed": {
+    "message": "Verbindung fehlgeschlagen: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "taskCreated": {
+    "message": "Aufgabe erstellt."
+  },
+  "openTask": {
+    "message": "Aufgabe in OpenProject öffnen"
+  },
+  "taskCreationFailed": {
+    "message": "Aufgabe konnte nicht erstellt werden: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Create OpenProject task</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <h1 data-i18n="createTask">Create OpenProject task</h1>
+    <form id="task-form">
+      <label for="project" data-i18n="project">Project</label>
+      <select id="project" required></select>
+      <label for="type" data-i18n="workPackageType">Work-package type</label>
+      <select id="type" required></select>
+      <label for="subject" data-i18n="subject">Subject</label>
+      <input id="subject" required>
+      <label for="description" data-i18n="description">Description</label>
+      <textarea id="description" rows="14" required></textarea>
+      <label for="assignee" data-i18n="assignee">Assignee</label>
+      <select id="assignee"><option value="">—</option></select>
+      <label for="priority" data-i18n="priority">Priority</label>
+      <select id="priority"><option value="">—</option></select>
+      <button type="submit" data-i18n="create">Create task</button>
+      <p id="status" role="status"></p>
+    </form>
+    <p id="result"></p>
+  </main>
+  <script type="module" src="create-task.js"></script>
+</body>
+</html>
